@@ -1,0 +1,160 @@
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body{
+            background-color:grey;
+            font-family: arial;
+            color: black;
+        }
+
+        .container{
+            padding:25px;
+            margin:auto;
+            margin-top:50px;
+            border-radius:10px;
+            width:400px;
+            box-shadow:8px 9px 10px;
+            background: rgb(211, 163, 177);
+            color:white;
+        }
+
+        h2{
+            text-align: center;
+            font-size:30px;
+        }
+
+        label{
+            font-weight:bold;
+        }
+
+        input, select{
+            width:100%;
+            padding:6px;
+            margin-top:5px;
+            margin-bottom:10px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+            margin-right:5px;
+        }
+
+        .buttons{
+            display:flex;
+            justify-content:space-between;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            width:48%;
+            padding:8px;
+        }
+
+        hr{
+            border:1px solid #f0ecec;
+        }
+
+    
+        #msg{
+            color:rgb(238, 144, 207);
+            text-align:center;
+            font-weight:bold;
+            margin-top:10px;
+        }
+
+    </style>
+
+    <script>
+        function showMessage(){
+            document.getElementById("msg").innerHTML = "Form Submitted Successfully!";
+            return false; 
+        }
+    </script>
+
+</head>
+
+<body>
+
+<div class="container">
+    <form onsubmit="return showMessage()">
+        <h2>Student Registration</h2>
+
+        <label>Enter Your Name:</label>
+        <input type="text" name="t1">
+
+        <hr>
+
+        <label>Enter Your Mobile Number:</label>
+        <input type="cel" name="t2">
+
+        <hr>
+
+        <label>Enter Your Email:</label>
+        <input type="email" name="t3">
+
+        <hr>
+
+        <label>Enter Date:</label>
+        <input type="date" name="t4">
+
+        <hr>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="t6">Male
+        <input type="radio" name="t6">Female
+
+        <hr>
+
+        <label>Select Blood Group:</label>
+        <select>
+            <option>A+</option>
+            <option>B+</option>
+            <option>O+</option>
+            <option>AB+</option>
+            <option>A-</option>
+            <option>B-</option>
+            <option>AB-</option>
+            <option>O-</option>
+        </select>
+
+        <hr>
+
+        <label>Select Department:</label>
+        <select>
+            <option>CM</option>
+            <option>IT</option>
+            <option>ME</option>
+            <option>CE</option>
+            <option>ENTC</option>
+        </select>
+
+        <hr>
+
+        <label>Course:</label><br>
+        <input type="checkbox">C
+        <input type="checkbox">C++
+        <input type="checkbox">Java
+        <input type="checkbox">HTML
+
+        <hr>
+
+        <label>Address:</label>
+        <input type="text">
+
+        <hr>
+
+        <div class="buttons">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+
+        
+        <p id="msg"></p>
+
+    </form>
+</div>
+
+</body>
+</html>
